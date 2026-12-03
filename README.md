@@ -24,7 +24,7 @@ This project is being developed step by step, starting with core financial calcu
 **Planned:**
 - FastAPI
 - SQLAlchemy
-- PostgreSQL
+- MySQL
 - LLM APIs
 - Multi-agent architecture
 - AWS
